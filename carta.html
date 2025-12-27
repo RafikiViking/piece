@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Going Merry | Carta</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Roboto:wght@300;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: url("fo.jpg") center / cover no-repeat fixed;
+}
+
+.overlay {
+    background: rgba(0,0,0,0.45);
+    min-height: 100vh;
+    padding: 60px 20px;
+}
+
+.page {
+    display: flex;
+    justify-content: center;
+}
+
+.merry {
+    background: linear-gradient(to bottom, #f5deb3, #deb887);
+    max-width: 900px;
+    width: 100%;
+    padding: 90px 60px 60px;
+    border-radius: 20px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+    position: relative;
+    color: #3a2f1c;
+}
+
+/* Merry SVG */
+.merry-head {
+    position: absolute;
+    top: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 140px;
+}
+
+/* Texto */
+h2 {
+    font-family: 'Pirata One', cursive;
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 3rem);
+    margin-bottom: 40px;
+}
+
+p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.signature {
+    margin-top: 40px;
+    font-weight: bold;
+}
+
+/* Volver */
+.back {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.back button {
+    padding: 12px 28px;
+    border-radius: 30px;
+    border: none;
+    background: #1e88e5;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .merry {
+        padding: 80px 25px 40px;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Música LOCAL -->
+<audio id="music" autoplay loop>
+    <source src="brook.mp3" type="audio/mpeg">
+</audio>
+
+<div class="overlay">
+<div class="page">
+<div class="merry">
+
+<img src="jaja.jpg" alt="Going Merry" class="merry-head">
+
+<h2>Para una conexión inesperada</h2>
+
+<p>Querida [Anto],</p>
+
+<p>
+Te escribo esto porque me quedé pensando en lo increíble que ha sido cruzarnos.
+Sé que, si miramos el calendario, nos conocemos desde hace apenas un suspiro,
+pero mi sensación interna dice algo totalmente distinto.
+</p>
+
+<p>
+A veces uno pasa mucho tiempo buscando personas con las que encajar de forma natural,
+y contigo todo ha sido tan fluido que me asusta y me alegra a la vez.
+Me sorprende la facilidad con la que puedo reírme contigo, la confianza que se ha generado
+en tan poco tiempo y esa sensación de que "nos hablamos el mismo idioma".
+</p>
+
+<p>
+Quería agradecerte por aparecer. En un mundo donde todo va tan rápido,
+encontrar a alguien que se sienta como un lugar seguro desde el primer día
+es un regalo que no quiero pasar por alto.
+</p>
+
+<p>
+Estoy muy feliz de que seas parte de mi presente y me emociona mucho
+todo lo que nos falta por compartir, ahora sí el tiempo se pone de nuestro lado.
+</p>
+
+<p>Gracias por ser esa sorpresa tan linda.</p>
+
+<p class="signature">
+Con mucho cariño,<br>
+[Naxo]
+</p>
+
+<div class="back">
+    <button onclick="goBack()">⬅ Volver</button>
+</div>
+
+</div>
+</div>
+</div>
+
+<script>
+/* Autoplay fallback */
+const music = document.getElementById("music");
+document.addEventListener("click", () => {
+    if (music.paused) music.play();
+}, { once: true });
+
+function goBack() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
